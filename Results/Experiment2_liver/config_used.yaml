@@ -1,0 +1,13 @@
+experiment_name: Experiment2
+output_dir: /home/andre/GitProjects/Datasplit/Results/Experiment2
+commit: 5be239240ababc5452d4aa0cfa192a3719dc506f
+dataset: liver_dataset
+fs_repeats: 100.0
+splitter_fns:
+- split_random
+- split_stratified
+- split_opdis
+- split_twinning
+- split_twinning_no_target
+splitter_repeats: 100.0
+

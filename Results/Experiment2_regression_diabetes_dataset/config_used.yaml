@@ -1,0 +1,17 @@
+experiment_name: Experiment2_regression
+output_dir: /home/andre/GitProjects/Datasplit/Results/Experiment2_regression_diabetes_dataset
+commit: 6f9cbb70f0ae94e44e307685724f5e719632a1ca
+dataset: diabetes_dataset
+methods:
+- random_forest
+- spearman
+fs_repeats: 100.0
+splitter_fns:
+- split_random
+- split_sbss
+- split_sbss_no_target
+- split_opdis
+- split_twinning
+- split_twinning_no_target
+splitter_repeats: 100.0
+

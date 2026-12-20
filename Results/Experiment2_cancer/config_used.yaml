@@ -1,0 +1,13 @@
+experiment_name: Experiment2
+output_dir: /home/andre/GitProjects/Datasplit/Results/Experiment2
+commit: 0ff900d39dbe4ff73b7ff137bc64a3c0a22dcfcb
+dataset: cancer_dataset
+fs_repeats: 100.0
+splitter_fns:
+- split_random
+- split_stratified
+- split_opdis
+- split_twinning
+- split_twinning_no_target
+splitter_repeats: 100.0
+

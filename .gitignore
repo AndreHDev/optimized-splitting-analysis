@@ -1,0 +1,12 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+/Results/Backup
+/matlab
+/Datasets/*
+!/Datasets/datasets.R
+Experiments/multiple_4Way.sh
+temp.R
+Experiments/*.sh
+.directory
